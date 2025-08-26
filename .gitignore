@@ -1,0 +1,45 @@
+# 忽略前端依赖目录
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# 忽略后端构建输出目录
+backend/target/
+backend/bin/
+
+# 忽略日志文件
+*.log
+logs/
+
+# 忽略IDE配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 忽略操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 忽略Java编译产物
+*.class
+*.jar
+*.war
+*.ear
+
+# 忽略环境配置文件
+.env
+.env.local
+.env.production
+
+# 忽略临时文件
+*.tmp
+*.temp
+
+# 忽略数据库文件
+*.db
+*.sqlite
+
+# 忽略系统文件
+.DS_Store
+desktop.ini
